@@ -14,7 +14,7 @@ categories = ["game-development", "multimedia::audio"]
 
 [dependencies]
 log = "0.4"
-firewheel = { version = "0.10.0", default-features = false, features = [
+firewheel = { git = "https://github.com/slyedoc/Firewheel", branch = "bevy-main", default-features = false, features = [
   "std",
 ] }
 js-sys = { version = "0.3.77", default-features = false }
